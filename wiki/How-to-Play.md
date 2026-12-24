@@ -1,0 +1,35 @@
+# How to play
+
+![Driving](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/drive.gif)
+
+**The story in one line:** you were ordered to pick up a truck and its crew and come straight back. You keep stopping for people instead.
+
+## Your first ten minutes
+1. **Drive right.** Jump the gaps and shoot what's in the way. If you fall, you can always jump back out.
+2. **Stop at green spanner signs.** Those are repair stations. They mend you, save your progress and let you travel.
+3. **Look for the small lamps.** Driving or walking past one saves your place too.
+4. **Climb out with USE** when you see a door, a ladder or somebody to talk to. Get back in the same way.
+5. **Find the crew at the culvert**, then go into the Relay.
+
+## Truck or on foot?
+The truck is tougher and hits harder. On foot, Silas is small, but he can climb, reach doors and fight up close. Some places only let one of them through.
+
+![On foot](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/foot.gif)
+
+## On foot, up close
+- **FIRE** next to somebody swings the rifle. Three in a row sends them flying.
+- **UP + FIRE** throws them into the air.
+- **DOWN + FIRE** in a jump slams down.
+- **DOWN + JUMP** slides. Nothing can hit you while you slide.
+
+## In the truck
+- Hold **CHARGE** for a bigger shot. When it flashes, it's full.
+- **DOWN + JUMP** rams through crates, raiders and gunfire.
+
+## Healing
+Repair stations mend everything. Beaten enemies sometimes drop repairs for the truck (green) or health for Silas (red). In boss fights, helpers turn up, and each one you beat drops a repair.
+
+## The map
+![The map](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/map.png)
+
+Press the menu button, or **M**. It shows where you've been, what's left to find, and where the tools you need are. Stand at a repair station to travel. Once you've been to both zones, the subway stops take you between them.
