@@ -6,7 +6,7 @@ I'm making a side-scrolling action game about a driver who has been told not to 
 
 You drive an old rescue tank across a ruined highway at sunset. When the tank can't fit, you climb out and go on foot as Silas Tanta: jump, climb, shoot, swing on a grapple, and hit things with the wrong end of a rifle. Inside, the view turns to top-down for dungeons with keys, puzzles and a boss.
 
-**[Play the demo in your browser](https://sirtanta.github.io/ironbound-releases/play/)** · [Guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Home.md) · [Releases](https://github.com/SirTanta/ironbound-releases/releases)
+**[Play the demo in your browser](https://sirtanta.github.io/ironbound-releases/play/)** · [Guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Home.md) · [Release notes](RELEASE-NOTES.md)
 
 **The full game is coming soon.** Until then, check out the books: the *Tanta Chronicles*.
 
