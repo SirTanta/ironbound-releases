@@ -8,7 +8,7 @@ Dungeons are seen from above. Each dungeon has its own way of opening doors, lik
 |---|---|---|
 | Relay | Broken Road, the main road | The Breach Charge and new wheels. Boss: Relay Sentry |
 | Crane Archive | Broken Road, the main road | The Hand Lamp |
-| Roofside Cache | Broken Road, on the High Line | Supplies |
+| Roofside Cache | Broken Road, on the High Line | The Grapple, on the bottom floor |
 | Pump house | Waterworks, the east end | The Waders. Boss: Pump Guardian |
 | Flood room | Broken Road, the main road | Hull plating. Opens once the pumps are running |
 

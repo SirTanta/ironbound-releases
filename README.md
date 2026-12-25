@@ -4,7 +4,7 @@
 
 I'm making a side-scrolling action game about a driver who has been told not to stop, and stops for everyone.
 
-You drive an armored truck across a ruined highway at sunset. When the truck can't fit, you climb out and go on foot as Silas Tanta: jump, climb, shoot, and hit things with the wrong end of a rifle. Inside, the view turns to top-down for dungeons with keys, puzzles and a boss.
+You drive an old rescue tank across a ruined highway at sunset. When the tank can't fit, you climb out and go on foot as Silas Tanta: jump, climb, shoot, swing on a grapple, and hit things with the wrong end of a rifle. Inside, the view turns to top-down for dungeons with keys, puzzles and a boss.
 
 **[Play the demo in your browser](https://sirtanta.github.io/ironbound-releases/play/)** · [Wiki](https://github.com/SirTanta/ironbound-releases/wiki) · [Releases](https://github.com/SirTanta/ironbound-releases/releases)
 
@@ -16,12 +16,15 @@ You drive an armored truck across a ruined highway at sunset. When the truck can
 | Drive, jump and shoot | Fight on foot at a raider camp |
 | ![Inside a dungeon](media/dungeon.gif) | ![A boss](media/boss.gif) |
 | Go inside | Beat what guards the road |
+| ![Swinging on the grapple](media/swing.gif) | ![The equipment screen](media/kit_tank.png) |
+| Swing from ring to ring | Fit out the tank, and Silas |
 
 ## What's in the demo
 
 - The first two zones, **Broken Road** and **Waterworks**
 - **Five dungeons** and **four bosses**
 - Two named champions, two raider camps on Broken Road, and three hidden caves
+- Four tools that work outside and in: the Breach Charge, the Hand Lamp, the Waders and the Grapple
 - Four people to pick up, and a story told in short talks and radio calls
 - Easy, Normal and Hard
 
@@ -39,7 +42,7 @@ On a phone, turn it sideways and use the buttons on the screen. On a computer:
 | K, held | Charge a bigger shot |
 | W / S | Aim up / down, climb, kneel |
 | E | Use: climb out, open, talk |
-| L | Light, or the truck's special weapon |
+| L | Light, or the tank's special weapon |
 | M | Map and pause |
 
 There's more in the [wiki](https://github.com/SirTanta/ironbound-releases/wiki/Controls).

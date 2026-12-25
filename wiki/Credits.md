@@ -11,3 +11,5 @@ Ironbound is made by SirTanta.
 ## Engine
 
 Ironbound runs on the [Godot Engine](https://godotengine.org), which is free and open source. Its license is in [CREDITS.md](https://github.com/SirTanta/ironbound-releases/blob/main/CREDITS.md).
+
+The lettering in menus and talks is **Open Sans**, which comes with Godot, under the [SIL Open Font License 1.1](https://openfontlicense.org).

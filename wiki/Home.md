@@ -2,9 +2,9 @@
 
 # Ironbound
 
-Welcome. I'm making **Ironbound**, a side-scrolling action game about a driver, an armored truck, and a road full of people who were left behind.
+Welcome. I'm making **Ironbound**, a side-scrolling action game about a driver, an old rescue tank, and a road full of people who were left behind.
 
-Outside, you drive, jump and shoot. Where the truck can't go, you climb out and fight on foot as Silas Tanta. Inside, the view changes to top-down for dungeons with keys, puzzles and a boss.
+Outside, you drive, jump and shoot. Where the tank can't go, you climb out and fight on foot as Silas Tanta. Inside, the view changes to top-down for dungeons with keys, puzzles and a boss.
 
 **[Play the demo](https://sirtanta.github.io/ironbound-releases/play/)**: free, in your browser, on a phone or a computer.
 

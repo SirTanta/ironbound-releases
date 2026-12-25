@@ -22,3 +22,5 @@ It runs on the **Godot Engine** (https://godotengine.org), which is free and ope
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Godot includes other open source parts. Their licenses are listed at https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt
+
+The lettering in menus and talks is **Open Sans**, which comes with Godot, under the [SIL Open Font License 1.1](https://openfontlicense.org).

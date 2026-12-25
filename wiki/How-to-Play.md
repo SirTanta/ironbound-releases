@@ -2,7 +2,7 @@
 
 ![Driving](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/drive.gif)
 
-**The story in one line:** you were ordered to pick up a truck and its crew and come straight back. You keep stopping for people instead.
+**The story in one line:** you were ordered to pick up a tank and its crew and come straight back. You keep stopping for people instead.
 
 ## Your first ten minutes
 1. **Drive right.** Jump the gaps and shoot what's in the way. If you fall, you can always jump back out.
@@ -11,8 +11,8 @@
 4. **Climb out with USE** when you see a door, a ladder or somebody to talk to. Get back in the same way.
 5. **Find the crew at the culvert**, then go into the Relay.
 
-## Truck or on foot?
-The truck is tougher and hits much harder. On open road, Silas's rifle is for small enemies: bring the truck for the big ones. Where the truck can't go, he's at full strength. Some places only let one of them through.
+## Tank or on foot?
+The tank is tougher and hits much harder. On open road, Silas's rifle is for small enemies: bring the tank for the big ones. Where the tank can't go, he's at full strength. Some places only let one of them through.
 
 ![On foot](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/foot.gif)
 
@@ -22,12 +22,12 @@ The truck is tougher and hits much harder. On open road, Silas's rifle is for sm
 - **DOWN + FIRE** in a jump slams down.
 - **DOWN + JUMP** slides. Nothing can hit you while you slide.
 
-## In the truck
+## In the tank
 - Hold **CHARGE** for a bigger shot. When it flashes, it's full.
 - **DOWN + JUMP** rams through crates, raiders and gunfire.
 
 ## Healing
-Repair stations mend everything. Beaten enemies sometimes drop repairs for the truck (green) or health for Silas (red). In boss fights, helpers turn up, and each one you beat drops a repair.
+Repair stations mend everything. Silas can also sleep in the back of the tank, once between stations: it's on the **Gear** page of the map. Beaten enemies sometimes drop repairs for the tank (green) or health for Silas (red). In boss fights, helpers turn up, and each one you beat drops a repair.
 
 ## The log
 Open the map and pick **Log**. It lists what's locked, what opens it and where to look, and the favours people have asked for.

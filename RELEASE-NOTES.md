@@ -7,12 +7,13 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 - Five dungeons: the Relay, Roofside Cache, Crane Archive, Flood room and Pump house
 - Four bosses: the Road Sentinel, Relay Sentry, Bank Patrol and Pump Guardian
 - Two champions, raider camps, three hidden caves, and four people to pick up
-- Tools you find in dungeons that also work outside, and a bench to improve them
+- Four tools you find in dungeons that also work outside, and a bench to improve them
+- The Grapple: throw it at a ring, swing, climb the rope and let go. It's at the bottom of the Roofside Cache
 - Salvage Run, a set of shuffled rooms you can replay, and Boss Practice
 - Easy, Normal and Hard
 
 **Good to know**
-- It's about a 46 MB download the first time.
+- It's about a 51 MB download the first time.
 - Your progress stays in the browser you played in.
 - Known issues are listed in the [wiki](https://github.com/SirTanta/ironbound-releases/wiki/Known-Issues).
 

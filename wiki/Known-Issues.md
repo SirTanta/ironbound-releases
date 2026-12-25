@@ -2,7 +2,7 @@
 
 This is a demo of a game I'm still working on. Here's what I know about.
 
-- **It's about a 46 MB download** the first time. On a slow connection, give it a minute.
+- **It's about a 51 MB download** the first time. On a slow connection, give it a minute.
 - **It needs an up-to-date browser.** If yours is too old, the page tells you.
 - **I've played it on an Android phone and in Chrome.** It also starts and runs in Firefox and in the engine Safari uses. I haven't tried a real iPhone or iPad yet.
 - **Gamepads aren't tested on real hardware.** The buttons are set up, so it may well work.

@@ -21,12 +21,17 @@ Somebody turned this town's water off because it cost too much. Shut two broken 
 - **Boss:** the Bank Patrol
 
 ## Raider camps
-Walk into a camp on foot and the gates close. Beat three waves to win a **tool part**. The truck can drive straight past if you'd rather not.
+Walk into a camp on foot and the gates close. Beat three waves to win a **tool part**. The tank can drive straight past if you'd rather not.
 
 ## Hidden caves
 ![A cave](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/cave.jpg)
 
 There are three in the demo. Each needs a tool from a dungeon to get in. Each also has a better chest that needs that tool's second stage.
 
+## Rings and balloons
+![The grapple](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/swing.jpg)
+
+The iron rings hanging under patched balloons are for the Grapple. There are two ways up on Broken Road and one in Waterworks, each with a chest at the top.
+
 ## People
-Eleven seats in the truck are empty. Four of those people are in the demo's zones. Listen for knocking.
+There are eleven empty seats to fill. Four of those people are in the demo's zones. Listen for knocking.
