@@ -19,6 +19,18 @@ You drive an old rescue tank across a ruined highway at sunset. When the tank ca
 | ![Swinging on the grapple](media/swing.gif) | ![The equipment screen](media/kit_tank.png) |
 | Swing from ring to ring | Fit out the tank, and Silas |
 
+<!--dl-->
+## Download it
+
+| For | File | Good to know |
+|---|---|---|
+| Windows | [75 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-windows.zip) | Unzip it and open "Ironbound demo". Windows may warn that it doesn't know the program: choose **More info**, then **Run anyway**. |
+| Mac | [99 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-mac.zip) | For Intel and Apple chips. The first time, macOS stops it: open **System Settings → Privacy & Security** and choose **Open Anyway**. |
+| Linux | [66 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-linux.tar.gz) | Unpack it and run `ironbound-demo.x86_64`. |
+| iPhone, iPad | [Play in Safari](https://sirtanta.github.io/ironbound-releases/play/) | Tap **Share**, then **Add to Home Screen** |
+
+<!--/dl-->
+
 ## What's in the demo
 
 - The first two zones, **Broken Road** and **Waterworks**
@@ -28,7 +40,7 @@ You drive an old rescue tank across a ruined highway at sunset. When the tank ca
 - Four people to pick up, and a story told in short talks and radio calls
 - Easy, Normal and Hard
 
-It's free, there's nothing to install, and there's no account. Your progress is saved in your own browser.
+It's free and there's no account. In the browser there's nothing to install, and your progress is saved there.
 
 ## Controls
 

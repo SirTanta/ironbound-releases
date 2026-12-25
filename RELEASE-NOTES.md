@@ -2,6 +2,11 @@
 
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
+**New in this version**
+- Downloads for Windows, Mac and Linux, and a Home Screen version for iPhone and iPad
+- The opening has been repainted, from the garage to the road
+- The story paintings show their full colours
+
 **What's in it**
 - Broken Road and Waterworks, the first two zones
 - Five dungeons: the Relay, Roofside Cache, Crane Archive, Flood room and Pump house
@@ -13,10 +18,10 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 - Easy, Normal and Hard
 
 **Good to know**
-- It's about a 51 MB download the first time.
+- It's about a 50 MB download the first time.
 - Your progress stays in the browser you played in.
 - Known issues are listed in the [guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Known-Issues.md).
 
-**To play it offline**, download [ironbound-demo-0.16.0.zip](https://sirtanta.github.io/ironbound-releases/download/ironbound-demo-0.16.0.zip) and unpack it. It has to be opened through a small local web server; the zip has a note on how.
+**To play the browser version offline**, download [ironbound-demo-0.16.0.zip](https://sirtanta.github.io/ironbound-releases/download/ironbound-demo-0.16.0.zip) and unpack it. It has to be opened through a small local web server; the zip has a note on how.
 
 The full game is coming soon. Until then, check out the books: the *Tanta Chronicles*.
