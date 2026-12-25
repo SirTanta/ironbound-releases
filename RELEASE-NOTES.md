@@ -3,9 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Downloads for Windows, Mac, Linux and Android, and a Home Screen version for iPhone and iPad
-- The opening has been repainted, from the garage to the road
-- The story paintings show their full colours
+- Silas fires the grapple from a launcher on each wrist, and swings from rope to rope
+- The grapple works as a pulley: fire over a wheel, walk away, and the crate is hauled to it
+- The pictures of the opening have been put right: one bus, and Silas lending a hand
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
@@ -13,7 +13,7 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 - Four bosses: the Road Sentinel, Relay Sentry, Bank Patrol and Pump Guardian
 - Two champions, raider camps, three hidden caves, and four people to pick up
 - Four tools you find in dungeons that also work outside, and a bench to improve them
-- The Grapple: throw it at a ring, swing, climb the rope and let go. It's at the bottom of the Roofside Cache
+- The Grapple: fire it at a ring, swing, climb the rope and let go. It's at the bottom of the Roofside Cache
 - Salvage Run, a set of shuffled rooms you can replay, and Boss Practice
 - Easy, Normal and Hard
 
