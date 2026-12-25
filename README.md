@@ -19,6 +19,7 @@ You drive an old rescue tank across a ruined highway at sunset. When the tank ca
 | ![Swinging on the grapple](media/swing.gif) | ![The equipment screen](media/kit_tank.png) |
 | Swing from ring to ring | Fit out the tank, and Silas |
 
+
 <!--dl-->
 ## Download it
 
@@ -27,6 +28,7 @@ You drive an old rescue tank across a ruined highway at sunset. When the tank ca
 | Windows | [75 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-windows.zip) | Unzip it and open "Ironbound demo". Windows may warn that it doesn't know the program: choose **More info**, then **Run anyway**. |
 | Mac | [99 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-mac.zip) | For Intel and Apple chips. The first time, macOS stops it: open **System Settings → Privacy & Security** and choose **Open Anyway**. |
 | Linux | [66 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-linux.tar.gz) | Unpack it and run `ironbound-demo.x86_64`. |
+| Android | [66 MB](https://github.com/SirTanta/ironbound-releases/raw/downloads/ironbound-demo-0.16.0-android.apk) | Open the file on your phone and allow your browser to install it. It's new and hasn't been tried on many phones yet, so [tell me](https://github.com/SirTanta/ironbound-releases/issues) how it runs. |
 | iPhone, iPad | [Play in Safari](https://sirtanta.github.io/ironbound-releases/play/) | Tap **Share**, then **Add to Home Screen** |
 
 <!--/dl-->

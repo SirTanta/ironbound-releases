@@ -3,7 +3,7 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Downloads for Windows, Mac and Linux, and a Home Screen version for iPhone and iPad
+- Downloads for Windows, Mac, Linux and Android, and a Home Screen version for iPhone and iPad
 - The opening has been repainted, from the garage to the road
 - The story paintings show their full colours
 
