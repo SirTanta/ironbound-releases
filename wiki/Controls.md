@@ -25,6 +25,8 @@ A fifth button shows up once you've found a special weapon or Silas's light.
 | L or V | Light, or special weapon |
 | M | Map and pause |
 
+On a ladder, hold **FIRE** and he stays put. Then up and down aim his shot at a slant.
+
 **Settings → Controls: Modern** lets you move and aim separately, with the mouse on a computer.
 
 ## Gamepad

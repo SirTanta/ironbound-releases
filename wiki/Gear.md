@@ -20,4 +20,6 @@ Dungeons hide pieces of gear. Some are on the fresh floors that open underneath 
 | Shock Plates | When the truck is hit, everyone close is hit back | Flood room |
 | Mirror Plates | Shots at the truck's nose go back where they came from | Flood room |
 
-**Gun power** goes up as you pick up P capsules, from a single shot to seeking shots.
+**Gun power** goes up as you find ammo clips, from a single shot to seeking shots. They're rare. Every third hit you take costs you a step.
+
+**The gold shield** is rarer still: nothing can touch you for nine seconds.

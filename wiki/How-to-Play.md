@@ -7,12 +7,12 @@
 ## Your first ten minutes
 1. **Drive right.** Jump the gaps and shoot what's in the way. If you fall, you can always jump back out.
 2. **Stop at green spanner signs.** Those are repair stations. They mend you, save your progress and let you travel.
-3. **Look for the small lamps.** Driving or walking past one saves your place too.
+3. **Look for the small lamps.** Driving or walking past one saves your place too. You also carry one of your own: set it down from the map screen to save where you like.
 4. **Climb out with USE** when you see a door, a ladder or somebody to talk to. Get back in the same way.
 5. **Find the crew at the culvert**, then go into the Relay.
 
 ## Truck or on foot?
-The truck is tougher and hits harder. On foot, Silas is small, but he can climb, reach doors and fight up close. Some places only let one of them through.
+The truck is tougher and hits much harder. On open road, Silas's rifle is for small enemies: bring the truck for the big ones. Where the truck can't go, he's at full strength. Some places only let one of them through.
 
 ![On foot](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/foot.gif)
 
@@ -28,6 +28,9 @@ The truck is tougher and hits harder. On foot, Silas is small, but he can climb,
 
 ## Healing
 Repair stations mend everything. Beaten enemies sometimes drop repairs for the truck (green) or health for Silas (red). In boss fights, helpers turn up, and each one you beat drops a repair.
+
+## The log
+Open the map and pick **Log**. It lists what's locked, what opens it and where to look, and the favours people have asked for.
 
 ## The map
 ![The map](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/map.png)

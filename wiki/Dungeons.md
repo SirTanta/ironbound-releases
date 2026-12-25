@@ -2,7 +2,7 @@
 
 ![Inside the Relay](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/dungeon.gif)
 
-Dungeons are seen from above. You'll need small keys for locked doors and a big key for the last one. The map in the corner fills in as you go.
+Dungeons are seen from above. Each dungeon has its own way of opening doors, like fuses, passes or valve wheels. Match the color to the door and to the mark on the map in the corner. The red one opens the big door. Every floor has its own look, and one lamp to save at.
 
 | Dungeon | Where | What you find |
 |---|---|---|
@@ -13,9 +13,12 @@ Dungeons are seen from above. You'll need small keys for locked doors and a big 
 | Flood room | Broken Road, the main road | Hull plating. Opens once the pumps are running |
 
 ## Getting through
-- **Boxes and plates:** push the box onto the plate. It clicks when it's right.
+- **Boxes and plates:** push the box onto the plate. The cradle locks it in when it's right. If you leave before the room is solved, the boxes go back.
+- **Chained boxes:** push one and the other is dragged the opposite way. Arrows show you where each will go.
 - **Cracked walls** need the Breach Charge.
 - **Rubble:** hold CHARGE until it flashes, then let go at it.
+- **Your charge shot** has a short reach. It also lights braziers, throws levers and shows up hidden rooms.
+- **Yellow signs** warn you about falling crates, steam and live current.
 - **Consoles** can be cover, but they blow up if you keep shooting them.
 - **Stuck?** Walk up to what's blocking you. The game tells you which tool you need and where it is, and your map marks the place.
 
