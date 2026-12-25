@@ -2,6 +2,10 @@
 
 Ironbound is made by SirTanta. The game, its story, art and music are © SirTanta, all rights reserved. You're welcome to play the demo, record it and stream it.
 
+## Pictures
+
+The pictures are original and **AI-assisted**, made for this game under SirTanta's direction.
+
 ## Music and sound
 
 - **The five main themes** (*A Promise on the Road*, *The Broken Road*, *Hold the Line*, *The Road Sentinel* and *The Road Opens*) are original, **AI-assisted** compositions. Every sound in them is synthesized. There are no samples, no recordings and no music packs.
