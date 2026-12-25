@@ -6,7 +6,7 @@ I'm making a side-scrolling action game about a driver who has been told not to 
 
 You drive an old rescue tank across a ruined highway at sunset. When the tank can't fit, you climb out and go on foot as Silas Tanta: jump, climb, shoot, swing on a grapple, and hit things with the wrong end of a rifle. Inside, the view turns to top-down for dungeons with keys, puzzles and a boss.
 
-**[Play the demo in your browser](https://sirtanta.github.io/ironbound-releases/play/)** · [Wiki](https://github.com/SirTanta/ironbound-releases/wiki) · [Releases](https://github.com/SirTanta/ironbound-releases/releases)
+**[Play the demo in your browser](https://sirtanta.github.io/ironbound-releases/play/)** · [Guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Home.md) · [Releases](https://github.com/SirTanta/ironbound-releases/releases)
 
 **The full game is coming soon.** Until then, check out the books: the *Tanta Chronicles*.
 
@@ -45,10 +45,10 @@ On a phone, turn it sideways and use the buttons on the screen. On a computer:
 | L | Light, or the tank's special weapon |
 | M | Map and pause |
 
-There's more in the [wiki](https://github.com/SirTanta/ironbound-releases/wiki/Controls).
+There's more in the [guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Controls.md).
 
 ## Found a problem?
 
 Please [open an issue](https://github.com/SirTanta/ironbound-releases/issues) and tell me what you were doing, and whether you were on a phone or a computer.
 
-This page holds the demo, its notes and the wiki. The game's code isn't public. See [CREDITS.md](CREDITS.md) for the music, the engine and what I used to make it.
+This page holds the demo, its notes and the guide. The game's code isn't public. See [CREDITS.md](CREDITS.md) for the music, the engine and what I used to make it.

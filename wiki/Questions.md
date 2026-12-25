@@ -10,6 +10,6 @@
 
 **Can I stream it or make videos?** Yes, please do.
 
-**Is the code public?** No. This is the home of the demo, its notes and this wiki.
+**Is the code public?** No. This is the home of the demo, its notes and this guide.
 
-**I'm stuck.** Open the map: it marks the tools you need. The [Bosses](Bosses) page has hints. If you think it's a bug, [tell me](https://github.com/SirTanta/ironbound-releases/issues).
+**I'm stuck.** Open the map: it marks the tools you need. The [Bosses](Bosses.md) page has hints. If you think it's a bug, [tell me](https://github.com/SirTanta/ironbound-releases/issues).

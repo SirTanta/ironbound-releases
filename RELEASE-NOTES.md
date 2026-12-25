@@ -15,7 +15,7 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 **Good to know**
 - It's about a 51 MB download the first time.
 - Your progress stays in the browser you played in.
-- Known issues are listed in the [wiki](https://github.com/SirTanta/ironbound-releases/wiki/Known-Issues).
+- Known issues are listed in the [guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Known-Issues.md).
 
 **To play it offline**, download [ironbound-demo-0.15.1.zip](https://sirtanta.github.io/ironbound-releases/download/ironbound-demo-0.15.1.zip) and unpack it. It has to be opened through a small local web server; the zip has a note on how.
 

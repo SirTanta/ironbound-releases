@@ -1,6 +1,6 @@
 # Gear
 
-![The equipment screen](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/kit_tank.png)
+![The equipment screen](../media/kit_tank.png)
 
 Dungeons hide pieces of gear. Some are on the fresh floors that open underneath once you've finished one. You put them on from the **Gear** page of the map. These are the ones in the demo's dungeons.
 

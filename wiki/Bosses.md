@@ -3,7 +3,7 @@
 These are hints. Stop reading here if you'd rather work them out.
 
 ## Road Sentinel (Broken Road)
-![Road Sentinel](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/boss.gif)
+![Road Sentinel](../media/boss.gif)
 
 It backs up before it rams. Jump and bounce over it. When it hits the wall it's stuck for a moment: that's when it takes triple damage.
 
@@ -14,7 +14,7 @@ Use the crates for cover while it fires. Shoot its core when it opens. It's safe
 It drops bombs from above, then dives. Get off the spot it's aiming at. After a dive it stalls low down, and takes triple damage.
 
 ## Pump Guardian (the Pump house)
-![Pump Guardian](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/guardian.gif)
+![Pump Guardian](../media/guardian.gif)
 
 When it marches at you, lead it over one of the floor grates. Its leg goes through and its tank cracks open. Its beams stop at crates, and you can dodge through its rings.
 

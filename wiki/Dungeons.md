@@ -1,6 +1,6 @@
 # Dungeons
 
-![Inside the Relay](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/dungeon.gif)
+![Inside the Relay](../media/dungeon.gif)
 
 Dungeons are seen from above. Each dungeon has its own way of opening doors, like fuses, passes or valve wheels. Match the color to the door and to the mark on the map in the corner. The red one opens the big door. Every floor has its own look, and one lamp to save at.
 

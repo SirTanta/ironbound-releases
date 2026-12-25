@@ -11,7 +11,7 @@ A highway in three layers: the road itself, the High Line above it and the drain
 - **Boss:** the Road Sentinel, at the east end
 
 ## Waterworks
-![Waterworks](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/waterworks.jpg)
+![Waterworks](../media/waterworks.jpg)
 
 Somebody turned this town's water off because it cost too much. Shut two broken pipes, get past what's guarding the water, and start the pumps.
 
@@ -24,12 +24,12 @@ Somebody turned this town's water off because it cost too much. Shut two broken 
 Walk into a camp on foot and the gates close. Beat three waves to win a **tool part**. The tank can drive straight past if you'd rather not.
 
 ## Hidden caves
-![A cave](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/cave.jpg)
+![A cave](../media/cave.jpg)
 
 There are three in the demo. Each needs a tool from a dungeon to get in. Each also has a better chest that needs that tool's second stage.
 
 ## Rings and balloons
-![The grapple](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/swing.jpg)
+![The grapple](../media/swing.jpg)
 
 The iron rings hanging under patched balloons are for the Grapple. There are two ways up on Broken Road and one in Waterworks, each with a chest at the top.
 

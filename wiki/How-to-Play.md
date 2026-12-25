@@ -1,6 +1,6 @@
 # How to play
 
-![Driving](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/drive.gif)
+![Driving](../media/drive.gif)
 
 **The story in one line:** you were ordered to pick up a tank and its crew and come straight back. You keep stopping for people instead.
 
@@ -14,7 +14,7 @@
 ## Tank or on foot?
 The tank is tougher and hits much harder. On open road, Silas's rifle is for small enemies: bring the tank for the big ones. Where the tank can't go, he's at full strength. Some places only let one of them through.
 
-![On foot](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/foot.gif)
+![On foot](../media/foot.gif)
 
 ## On foot, up close
 - **FIRE** next to somebody swings the rifle. Three in a row sends them flying.
@@ -33,6 +33,6 @@ Repair stations mend everything. Silas can also sleep in the back of the tank, o
 Open the map and pick **Log**. It lists what's locked, what opens it and where to look, and the favours people have asked for.
 
 ## The map
-![The map](https://raw.githubusercontent.com/SirTanta/ironbound-releases/main/media/map.png)
+![The map](../media/map.png)
 
 Press the menu button, or **M**. It shows where you've been, what's left to find, and where the tools you need are. Stand at a repair station to travel. Once you've been to both zones, the subway stops take you between them.
