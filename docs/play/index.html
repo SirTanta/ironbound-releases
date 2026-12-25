@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Ironbound: demo</title>
-<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ironbound"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#130d14"><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><!--/app-->
 <meta name="description" content="Ironbound demo: drive an old rescue tank across a ruined road at sunset, climb out, and fight on foot. Plays in your browser, on phone or computer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>
@@ -30,7 +29,7 @@ if(matchMedia("(pointer:coarse)").matches&&devicePixelRatio>2)Object.definePrope
 <script src="godot.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:30063864,tunes:9098932},total=SIZES.zip+SIZES.pck;let got=0;
+const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:30101152,tunes:9098932},total=SIZES.zip+SIZES.pck;let got=0;
 const realFetch=window.fetch.bind(window);
 const fail=e=>{$('msg').textContent='The game could not start: '+(e&&e.message||e);$('bar').remove()};
 // What arrives is counted as it goes by, and handed straight on.
