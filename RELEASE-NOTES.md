@@ -1,4 +1,4 @@
-# Ironbound demo 0.18.1
+# Ironbound demo 0.18.2
 
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
@@ -24,6 +24,6 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 - Your progress stays in the browser you played in.
 - Known issues are listed in the [guide](https://github.com/SirTanta/ironbound-releases/blob/main/wiki/Known-Issues.md).
 
-**To play the browser version offline**, download [ironbound-demo-0.18.1.zip](https://sirtanta.github.io/ironbound-releases/download/ironbound-demo-0.18.1.zip) and unpack it. It has to be opened through a small local web server; the zip has a note on how.
+**To play the browser version offline**, download [ironbound-demo-0.18.2.zip](https://sirtanta.github.io/ironbound-releases/download/ironbound-demo-0.18.2.zip) and unpack it. It has to be opened through a small local web server; the zip has a note on how.
 
 The full game is coming soon. Until then, check out the books: the *Tanta Chronicles*.
