@@ -3,8 +3,8 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Silas can climb down every ladder, not only up: stand at the top and press down
-- Nothing is stacked at the foot of a ladder any more
+- Dungeons open with Silas on foot, running in under the brick with his lamp, and with their own music from the first moment
+- He can climb down every ladder, not only up: stand at the top and press down
 - Silas climbs in and out of Bertha: a boot on the wheel, over the side, and her front snaps shut behind him
 - Bertha wears the road: mud and dust that wash off in water, scorches and smoke when she is hurt, wet tracks after a puddle, fences that break, and lamps that light the way
 - A new achievement for watching the opening right through. Mind the scarf
