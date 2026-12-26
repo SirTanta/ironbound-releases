@@ -1,5 +1,5 @@
 // Keeps the game once it has been fetched. The page itself is always asked for first, so an update is never missed.
-const KEEP="ironbound-0.17.1",BIG=["engine.wasm","game.wasm","tunes.wasm","godot.js","index.audio.worklet.js","index.audio.position.worklet.js"];
+const KEEP="ironbound-0.17.2",BIG=["engine.wasm","game.wasm","tunes.wasm","godot.js","index.audio.worklet.js","index.audio.position.worklet.js"];
 self.addEventListener("install",e=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("ironbound-")&&n!==KEEP).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin||e.request.headers.has("range"))return;

@@ -3,10 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
+- The opening has its own music for the training years, and the words hold still while they type
+- Press UP to go in at a door, a tunnel or a cave. The watchtowers at the base can be climbed
 - A proper start: the base where Silas rebuilt his tank, Commander Rell, and a training yard that teaches everything one step at a time. You can skip it from the pause screen
 - Start over, on the title screen: play the prelude again without touching your story, begin a new story, or erase everything
-- Every tool you find now shows you how it works, right where you find it
-- The tank blows up in style, and Silas goes down fighting
+- Fixed: finishing the training yard gave away a missile too early
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
