@@ -3,10 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- The title has a song of its own, "Leave a Light On"
-- The family crest is made of the same iron as the name beside it
-- Every mark is on the thing it points at: the corners round a crate socket, which turn green once a crate is in it, the ring of a grapple post, the place to stand at a winch, and the weak place of every boss
-- In dungeons, HIT HERE is in front of the machine and not hidden behind it
+- Play with a mouse: it aims, left click fires, and holding right click charges. There is nothing to switch on
+- On a keyboard, hold SHIFT to stand still and aim in any of eight directions, diagonals included
+- Water takes its light from the place it is in, and no longer shines
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
