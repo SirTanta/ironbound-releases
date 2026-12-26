@@ -4,6 +4,7 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 
 **New in this version**
 - A proper start: the base where Silas rebuilt his tank, Commander Rell, and a training yard that teaches everything one step at a time. You can skip it from the pause screen
+- Start over, on the title screen: play the prelude again without touching your story, begin a new story, or erase everything
 - Every tool you find now shows you how it works, right where you find it
 - The tank blows up in style, and Silas goes down fighting
 
