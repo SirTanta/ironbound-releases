@@ -3,11 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Silas climbs in and out of Bertha: a boot on the wheel, over the side, and her front snaps shut behind him. It is quick, and you can drive or shoot from the first moment of it
-- The start of the drive has been painted again. Mind the scarf
+- Silas can climb down every ladder, not only up: stand at the top and press down
+- Nothing is stacked at the foot of a ladder any more
+- Silas climbs in and out of Bertha: a boot on the wheel, over the side, and her front snaps shut behind him
 - Bertha wears the road: mud and dust that wash off in water, scorches and smoke when she is hurt, wet tracks after a puddle, fences that break, and lamps that light the way
-- The watchtowers have been repainted, with a ladder that is clear to the top, and Silas stands behind the rail
-- A new achievement for watching the opening right through, which makes 23 in the demo
+- A new achievement for watching the opening right through. Mind the scarf
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
