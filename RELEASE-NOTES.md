@@ -3,11 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- The opening has its own music for the training years, and the words hold still while they type
+- A jukebox: finish a zone and its songs are yours to play, 22 of them in the demo. It is under Extras on the title screen, and it stands in the garage at the base
+- 22 achievements to earn in the demo, some of them sensible, each with its own painted badge
+- They open things: paint for the tank, an old television or four shades of green for the whole picture, confetti, and a radio that plays the song you choose while you drive
+- The names of places hang on an iron sign
 - Press UP to go in at a door, a tunnel or a cave. The watchtowers at the base can be climbed
-- A proper start: the base where Silas rebuilt his tank, Commander Rell, and a training yard that teaches everything one step at a time. You can skip it from the pause screen
-- Start over, on the title screen: play the prelude again without touching your story, begin a new story, or erase everything
-- Fixed: finishing the training yard gave away a missile too early
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
