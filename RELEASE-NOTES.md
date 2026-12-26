@@ -3,11 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- A jukebox: finish a zone and its songs are yours to play, 22 of them in the demo. It is under Extras on the title screen, and it stands in the garage at the base
-- 22 achievements to earn in the demo, some of them sensible, each with its own painted badge
-- They open things: paint for the tank, an old television or four shades of green for the whole picture, confetti, and a radio that plays the song you choose while you drive
-- The names of places hang on an iron sign, and inside a dungeon the hints say DODGE, as the button does
-- The tutorial is clearer: nothing can be fired before the firing pin is in, and Boss Practice has the bosses you have met
+- Silas is part of the world: he winds the gates open, shoulders doors, splashes through puddles, kicks cans down the road and passes behind the fences
+- Silas and the tank hurt different things. Armour wants the tank; small quick machines want Silas. A sign over them says who
+- Falling things are fair now: painted warning signs on the road, one plain warning in a dungeon, and nothing comes down on a door or on anybody who is talking
+- A jukebox and 22 achievements, with paint for the tank, old television and four shades of green, confetti, and a radio that plays the song you choose while you drive
+- The tutorial is clearer: nothing can be fired before the firing pin is in
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
