@@ -3,9 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Silas fires the grapple from a launcher on each wrist, and swings from rope to rope
-- The grapple works as a pulley: fire over a wheel, walk away, and the crate is hauled to it
-- The pictures of the opening have been put right: one bus, and Silas lending a hand
+- A proper start: the base where Silas rebuilt his tank, Commander Rell, and a training yard that teaches everything one step at a time. You can skip it from the pause screen
+- Every tool you find now shows you how it works, right where you find it
+- The tank blows up in style, and Silas goes down fighting
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
