@@ -7,7 +7,7 @@ The first public demo. **[Play it in your browser](https://sirtanta.github.io/ir
 - 22 achievements to earn in the demo, some of them sensible, each with its own painted badge
 - They open things: paint for the tank, an old television or four shades of green for the whole picture, confetti, and a radio that plays the song you choose while you drive
 - The names of places hang on an iron sign, and inside a dungeon the hints say DODGE, as the button does
-- Press UP to go in at a door, a tunnel or a cave. The watchtowers at the base can be climbed
+- The tutorial is clearer: nothing can be fired before the firing pin is in, and Boss Practice has the bosses you have met
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
