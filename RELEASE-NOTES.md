@@ -3,11 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Silas is part of the world: he winds the gates open, shoulders doors, splashes through puddles, kicks cans down the road and passes behind the fences
-- Silas and the tank hurt different things. Armour wants the tank; small quick machines want Silas. A sign over them says who
-- Falling things are fair now: painted warning signs on the road, one plain warning in a dungeon, and nothing comes down on a door or on anybody who is talking
-- A jukebox and 22 achievements, with paint for the tank, old television and four shades of green, confetti, and a radio that plays the song you choose while you drive
-- The tutorial is clearer: nothing can be fired before the firing pin is in
+- Silas climbs in and out of Bertha: a boot on the wheel, over the side, and her front snaps shut behind him. It is quick, and you can drive or shoot from the first moment of it
+- The start of the drive has been painted again. Mind the scarf
+- Bertha wears the road: mud and dust that wash off in water, scorches and smoke when she is hurt, wet tracks after a puddle, fences that break, and lamps that light the way
+- The watchtowers have been repainted, with a ladder that is clear to the top, and Silas stands behind the rail
+- A new achievement for watching the opening right through, which makes 23 in the demo
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
