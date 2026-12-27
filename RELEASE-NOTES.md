@@ -3,9 +3,12 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- Hints are only for whoever asks. When a puzzle has you stuck, a cord drops from the ceiling. Pull it for a hint, pull it again to be shown the next step, or leave it hanging and work it out yourself
-- The grapple is animated every way you fire it, up and down as well as across
-- New faces for the people on the job board
+- The maps are about twice the size. A gate in each zone leads to a whole new half, with its own name and station
+- Free running: four rooftop runs, on foot, with springs, a zip line and a clock. Keep moving and Silas speeds up. If you fall, you only lose time
+- Crowds to mow down, and a survival bell to ring when you want one that never ends
+- Everything else takes some thinking. Some raiders wear armor, and a badge shows what breaks it: a held charge, a missile, or something else
+- Bosses can't be finished in a few shots anymore
+- A small fix to one of the opening pictures
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
