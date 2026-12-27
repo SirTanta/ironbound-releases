@@ -3,13 +3,8 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **New weapons:** a scattergun, a long rifle, an autocannon and a mortar, on top of the rifle and cannon you start with. Carry two each, and swap with one tap
-- **They're at the end of the climbs.** Opening the chest now clears the section, and the map puts a tick on it
-- **Better guns the further you go:** Mara improves them for scrap, and can do more once you reach Waterworks
-- **Reloading:** Silas reloads by himself when you stop firing
-- **New phone buttons:** a bigger FIRE button that shows your gun, and a USE button that says what it will do. If you'd moved your buttons, they're back in their starting places
-- **Flying enemies** can't come through platforms any more
-- **The tank drives behind** girders, lamp posts and pipes
+- **You can tell what's solid now.** Anything with a bright edge can be jumped on, broken or opened. A red edge blows up. Everything else is scenery, and it's greyer or darker so it stays out of the way
+- **New this week:** four new guns at the end of the climbs, upgrades at Mara's bench, reloading, and clearer phone buttons
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
