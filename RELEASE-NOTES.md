@@ -3,11 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- The opening is painted again. A town the war has been through, the people in it, and what Silas was there for
-- Conversations read better from start to finish, and radio calls wait until the shooting is over
-- WHO'S WHO, on the pause screen beside the story so far: Silas's service record, and who answers to whom
-- Face to face you see who you are talking to. On the radio they are only voices
-- If the game ever sticks on a dark screen it brings itself back
+- A JOB BOARD, open from the first road. Fetch people who are stranded in the back of the tank, with raiders after you. Haul things that break, put up a tent and hold it, hunt down raiders with a name
+- The jobs are about people, and the people know each other. Whoever you help stays where you brought them, with more to say later
+- Every job spreads your name, and a name is worth something. Jobs come round again, harder, for other people
+- Go back into any dungeon you have cleared. The lift just inside goes deeper every time
+- LOOK INSIDE the tank: a bed, a kettle, a ramp, and room for a few
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
