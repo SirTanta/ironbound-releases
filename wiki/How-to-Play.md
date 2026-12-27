@@ -11,6 +11,9 @@
 4. **Climb out with USE** when you see a door, a ladder or somebody to talk to. Get back in the same way.
 5. **Find the crew at the culvert**, then go into the Relay.
 
+## What can I touch?
+Look for a **bright edge**. Crates, chests, sandbags and anything else with one is solid, or can be broken or opened. A **red edge** means it blows up. Greyed-out things behind you and big dark shapes in front of you are scenery, so drive straight past.
+
 ## Tank or on foot?
 The tank is tougher and hits much harder. On open road, Silas's rifle is for small enemies: bring the tank for the big ones. Where the tank can't go, he's at full strength. Some places only let one of them through.
 
