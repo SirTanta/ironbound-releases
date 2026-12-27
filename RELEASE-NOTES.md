@@ -3,6 +3,7 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
+- In a phone's browser, coming back to the game no longer leaves a black screen: it starts again by itself from your last light
 - Play with a mouse: it aims, left click fires, and holding right click charges. There is nothing to switch on
 - On a keyboard, hold SHIFT to stand still and aim in any of eight directions, diagonals included
 - Water takes its light from the place it is in, and no longer shines
