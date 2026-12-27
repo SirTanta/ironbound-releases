@@ -3,8 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **You can tell what's solid now.** Anything with a bright edge can be jumped on, broken or opened. A red edge blows up. Everything else is scenery, and it's greyer or darker so it stays out of the way
-- **New this week:** four new guns at the end of the climbs, upgrades at Mara's bench, reloading, and clearer phone buttons
+- **The road between the two zones is twice as long,** and there's something to do on it: two fights, a raider camp to take on foot, and a tower with a chest on top. It pays to do them all
+- **Longer sections:** Crossroads runs straight on into Scrap Flats, with fewer cuts along the way
+- **The tank faces the way you left it** when you come back to your game
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
