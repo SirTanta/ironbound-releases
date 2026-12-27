@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Ironbound: demo</title>
-<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ironbound"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#130d14"><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><!--/app-->
 <meta name="description" content="Ironbound demo: drive an old rescue tank across a ruined road at sunset, climb out, and fight on foot. Plays in your browser, on phone or computer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>
@@ -13,6 +12,7 @@ canvas{display:block;position:fixed;inset:0;outline:none}
 #mark img{display:block;image-rendering:auto}#mark .c{height:calc(var(--all)*.168)}
 #card{position:absolute;right:calc(var(--u)*20);bottom:calc(var(--u)*46);width:min(calc(var(--u)*262),82vw);text-align:right;z-index:1;text-shadow:0 1px 3px #140a12,0 0 10px #140a12}
 progress{-webkit-appearance:none;appearance:none;width:100%;height:calc(var(--u)*9);min-height:9px;border:0;border-radius:4px;background:rgba(20,10,16,.72);box-shadow:0 0 0 2px #7a4a2c,0 0 0 3px #1a0e12;overflow:hidden}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c);transition:width .25s}progress::-moz-progress-bar{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c)}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c);transition:width .25s}progress::-moz-progress-bar{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c)}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c);transition:width .25s}progress::-moz-progress-bar{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c)}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c);transition:width .25s}progress::-moz-progress-bar{background:linear-gradient(#ffcf7a,#e8892f 60%,#a8521c)}
+#lost{position:fixed;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#1c1014;text-align:center}#lost[hidden]{display:none}#lost p{margin:0;padding:0 24px}#lost button{font:600 18px system-ui,sans-serif;color:#2a1410;background:#f0a04a;border:0;border-radius:8px;padding:14px 28px}
 #turn{display:none;position:fixed;left:0;right:0;bottom:22%;text-align:center;pointer-events:none;text-shadow:0 1px 4px #000}
 @media(orientation:portrait) and (pointer:coarse){#turn{display:block}}
 </style></head><body>
@@ -22,10 +22,20 @@ progress{-webkit-appearance:none;appearance:none;width:100%;height:calc(var(--u)
 // The same sums as scripts/title.gd, so that the name is where the game will draw it.
 {const fit=()=>{const w=innerWidth,h=innerHeight,u=Math.min(w/640,h/360),s=w/u,all=Math.min(Math.max(s*.5,318),440),tall=all*.168,badge=tall*0.74479,lw=all-badge-8,r=document.documentElement.style;r.setProperty('--u',u+'px');r.setProperty('--all',all*u+'px');const l=document.querySelector('#mark .l');if(l){l.style.width=lw*u+'px';l.style.marginTop=(tall-lw*0.15208)*.44*u+'px'}};fit();addEventListener('resize',fit)}
 </script>
+<div id="lost" hidden><p id="why">Bringing the picture back. Your place is kept.</p><button id="again">Carry on</button></div>
 <div id="turn">Turn your phone sideways to play</div>
 <script>
 // Phones: draw at most 2x. The art gains nothing from 3x, and the lower load keeps input quick.
 if(matchMedia("(pointer:coarse)").matches&&devicePixelRatio>2)Object.defineProperty(window,"devicePixelRatio",{get:()=>window.__sharp||2});
+</script>
+<script>
+// A phone may take the picture away while the game is out of sight, and the engine cannot get it back: it only asks for a
+// reload, in a box that some apps never show. So start again from the last light, by itself the first time and then on a tap.
+{const $=i=>document.getElementById(i),again=()=>{setTimeout(()=>{$('why').textContent='If nothing happens, close the game and open it again. Your place is kept.'},4000);location.reload()};let gone=false;
+const lost=()=>{if(gone)return;gone=true;$('lost').hidden=false;$('again').onclick=again;let last=0;try{last=+sessionStorage.getItem('lost')||0;sessionStorage.setItem('lost',Date.now())}catch(e){last=Date.now()}
+  if(Date.now()-last<60000)return;const go=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',go);setTimeout(again,400)}};document.addEventListener('visibilitychange',go);go()};
+document.addEventListener('webglcontextlost',e=>{e.stopImmediatePropagation();e.preventDefault();lost()},true);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>{const c=$('canvas'),g=window.Engine&&!$('load')&&c.getContext('webgl2');if(g&&g.isContextLost())lost()},1200)})}
 </script>
 <script src="godot.js"></script>
 <script>
