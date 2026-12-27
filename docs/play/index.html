@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Ironbound: demo</title>
-<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ironbound"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#130d14"><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><!--/app-->
 <meta name="description" content="Ironbound demo: drive an old rescue tank across a ruined road at sunset, climb out, and fight on foot. Plays in your browser, on phone or computer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>
@@ -33,15 +32,17 @@ if(matchMedia("(pointer:coarse)").matches&&devicePixelRatio>2)Object.definePrope
 // A phone may take the picture away while the game is out of sight, and the engine cannot get it back: it only asks for a
 // reload, in a box that some apps never show. So start again from the last light, by itself the first time and then on a tap.
 {const $=i=>document.getElementById(i),again=()=>{setTimeout(()=>{$('why').textContent='If nothing happens, close the game and open it again. Your place is kept.'},4000);location.reload()};let gone=false;
-const lost=()=>{if(gone)return;gone=true;$('lost').hidden=false;$('again').onclick=again;let last=0;try{last=+sessionStorage.getItem('lost')||0;sessionStorage.setItem('lost',Date.now())}catch(e){last=Date.now()}
+const lost=(code)=>{if(gone)return;gone=true;$('lost').hidden=false;if(code){$('why').textContent='The game got stuck. Your place is kept. ('+code+')';$('again').onclick=again;return}$('again').onclick=again;let last=0;try{last=+sessionStorage.getItem('lost')||0;sessionStorage.setItem('lost',Date.now())}catch(e){last=Date.now()}
   if(Date.now()-last<60000)return;const go=()=>{if(!document.hidden){document.removeEventListener('visibilitychange',go);setTimeout(again,400)}};document.addEventListener('visibilitychange',go);go()};
+// The game says where it has got to once a second (watch.gd). Ten seconds of nothing, with the page in sight, and it has stopped.
+let quiet=0;setInterval(()=>{const b=window.__beat;quiet=!b||document.hidden||Date.now()-b[0]<4000?0:quiet+1;if(quiet>=5)lost(b[1])},2000);
 document.addEventListener('webglcontextlost',e=>{e.stopImmediatePropagation();e.preventDefault();lost()},true);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(()=>{const c=$('canvas'),g=window.Engine&&!$('load')&&c.getContext('webgl2');if(g&&g.isContextLost())lost()},1200)})}
 </script>
 <script src="godot.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:32897364,tunes:12486504},total=SIZES.zip+SIZES.pck;let got=0;
+const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:32335544,tunes:12486504},total=SIZES.zip+SIZES.pck;let got=0;
 const realFetch=window.fetch.bind(window);
 const fail=e=>{$('msg').textContent='The game could not start: '+(e&&e.message||e);$('bar').remove()};
 // What arrives is counted as it goes by, and handed straight on.
