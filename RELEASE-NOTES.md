@@ -3,10 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- In a phone's browser, coming back to the game no longer leaves a black screen: it starts again by itself from your last light
-- Play with a mouse: it aims, left click fires, and holding right click charges. There is nothing to switch on
-- On a keyboard, hold SHIFT to stand still and aim in any of eight directions, diagonals included
-- Water takes its light from the place it is in, and no longer shines
+- The opening is painted again. A town the war has been through, the people in it, and what Silas was there for
+- Conversations read better from start to finish, and radio calls wait until the shooting is over
+- WHO'S WHO, on the pause screen beside the story so far: Silas's service record, and who answers to whom
+- Face to face you see who you are talking to. On the radio they are only voices
+- If the game ever sticks on a dark screen it brings itself back
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
