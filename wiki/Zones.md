@@ -12,6 +12,9 @@ A highway in three layers: the road itself, the High Line above it and the drain
 - **Champion:** Old Hungry
 - **Boss:** the Road Sentinel, at the east end
 
+## The Causeway
+The road between Broken Road and Waterworks. You can drive straight across, or do everything on it: a fight at each end, a raider camp in the middle that you take on foot, and a tower with a chest on top. The line at the top of the screen shows what's left, and finishing all of it pays the most. Once you've driven it, you can skip it.
+
 ## Waterworks
 ![Waterworks](../media/waterworks.jpg)
 
