@@ -3,14 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Sections.** Each zone is split into separate places now, with a letter, a name and a danger level. Drive into a tunnel and you're in the next one at once
-- **Sections on foot.** Some climb and some drop into the dark, and the tank can't follow you in
-- **Dungeons are something you make your way to.** Get through a section on foot, and the dungeon is at the end of it
-- **Go home.** The west end of Broken Road leads back to the Base, and past the garage there's a beach. Park there and watch the waves
-- **A dungeon with a boss** at the far end of each new road
-- **A short drive** from Broken Road to the Waterworks. You can skip it once you've driven it
-- The road runs into its gates, there are no more invisible walls, and Silas lets go at the bottom of a rope
-- Enemies stand further apart early on, and you see a little more of the world at once
+- **A new opening.** It happens in the right order now, all in one evening, with six scenes painted again or corrected
+- **New music for the opening:** one slow harp under the tune, and no jingle
+- **The beach is painted.** Drive home, go past the garage, and park by the water
+- The title song is cleaner where two notes used to rub together
+- **[An official wiki](https://sirtanta.github.io/ironbound-releases/wiki/)**, with a walkthrough that keeps its answers hidden until you tap them
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
