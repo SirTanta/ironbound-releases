@@ -3,12 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- The maps are about twice the size. A gate in each zone leads to a whole new half, with its own name and station
-- Free running: four rooftop runs, on foot, with springs, a zip line and a clock. Keep moving and Silas speeds up. If you fall, you only lose time
-- Crowds to mow down, and a survival bell to ring when you want one that never ends
-- Everything else takes some thinking. Some raiders wear armor, and a badge shows what breaks it: a held charge, a missile, or something else
-- Bosses can't be finished in a few shots anymore
-- A small fix to one of the opening pictures
+- The gates to the new halves of the map are locked now, and each one opens its own way. On Broken Road, blast the fallen stone away. At the Waterworks, get past the boss and climb to the wheel above the gate
+- The line down from the rooftops hangs from proper masts, with signs that say where it goes
+- Rooftops stand on what's under them, and the edges of the new areas are tidier
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
