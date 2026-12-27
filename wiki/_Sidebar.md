@@ -1,8 +1,10 @@
 **[Ironbound](Home.md)**
 
 - [How to play](How-to-Play.md)
+- [Walkthrough](Walkthrough.md)
 - [Controls](Controls.md)
 - [Zones](Zones.md)
+- [Sections](Sections.md)
 - [Dungeons](Dungeons.md)
 - [Bosses](Bosses.md)
 - [Tools and upgrades](Tools-and-Upgrades.md)

@@ -6,11 +6,15 @@ Dungeons are seen from above. Each dungeon has its own way of opening doors, lik
 
 | Dungeon | Where | What you find |
 |---|---|---|
-| Relay | Broken Road, the main road | The Breach Charge and new wheels. Boss: Relay Sentry |
-| Crane Archive | Broken Road, the main road | The Hand Lamp |
-| Roofside Cache | Broken Road, on the High Line | The Grapple, on the bottom floor |
-| Pump house | Waterworks, the east end | The Waders. Boss: Pump Guardian |
-| Flood room | Broken Road, the main road | Hull plating. Opens once the pumps are running |
+| Relay | Broken Road, up through The Relay Yard | The Breach Charge and new wheels. Boss: Relay Sentry |
+| Crane Archive | Broken Road, up through The Crane Shaft | The Hand Lamp |
+| Roofside Cache | Broken Road, up from the High Line through The Gutters | The Grapple, on the bottom floor |
+| Pump house | Waterworks, down through The Penstocks | The Waders. Boss: Pump Guardian |
+| Flood room | Broken Road, down through The Sluiceway | Hull plating. Opens once the pumps are running |
+
+You have to make your way to a dungeon first, through a [section](Sections.md) on foot. Once you've reached it, the door by the road takes you straight there.
+
+There are two more, one at the end of each zone's far road.
 
 ## Getting through
 - **Boxes and plates:** push the box onto the plate. The cradle locks it in when it's right. If you leave before the room is solved, the boxes go back.

@@ -1,8 +1,10 @@
 # Zones
 
-The demo has the first two.
+The demo has the first two. Each is split into **[sections](Sections.md)**, with a map of how they join up. A short drive connects one zone to the next, and you can skip it once you've driven it.
 
 ## Broken Road
+West of Crossroads is **the Base**, where you started. You can go home whenever you like.
+
 A highway in three layers: the road itself, the High Line above it and the drains below. Lifts join them up.
 
 - **Look for:** two raider camps, a cracked wall, a cave that's too dark to enter, and someone knocking on a rail
