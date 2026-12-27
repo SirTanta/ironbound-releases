@@ -3,9 +3,14 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- The gates to the new halves of the map are locked now, and each one opens its own way. On Broken Road, blast the fallen stone away. At the Waterworks, get past the boss and climb to the wheel above the gate
-- The line down from the rooftops hangs from proper masts, with signs that say where it goes
-- Rooftops stand on what's under them, and the edges of the new areas are tidier
+- **Sections.** Each zone is split into separate places now, with a letter, a name and a danger level. Drive into a tunnel and you're in the next one at once
+- **Sections on foot.** Some climb and some drop into the dark, and the tank can't follow you in
+- **Dungeons are something you make your way to.** Get through a section on foot, and the dungeon is at the end of it
+- **Go home.** The west end of Broken Road leads back to the Base, and past the garage there's a beach. Park there and watch the waves
+- **A dungeon with a boss** at the far end of each new road
+- **A short drive** from Broken Road to the Waterworks. You can skip it once you've driven it
+- The road runs into its gates, there are no more invisible walls, and Silas lets go at the bottom of a rope
+- Enemies stand further apart early on, and you see a little more of the world at once
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
