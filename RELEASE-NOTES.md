@@ -3,11 +3,10 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **A new opening.** It happens in the right order now, all in one evening, with six scenes painted again or corrected
-- **New music for the opening:** one slow harp under the tune, and no jingle
-- **The beach is painted.** Drive home, go past the garage, and park by the water
-- The title song is cleaner where two notes used to rub together
-- **[An official wiki](https://sirtanta.github.io/ironbound-releases/wiki/)**, with a walkthrough that keeps its answers hidden until you tap them
+- **The High Line has a proper underside:** broken girders and hanging cables, where it used to be cut off flat
+- **Platforms hung from balloons** are just platforms now, with no road pillars under them
+- **In the full game:** a way back down from Signal Ridge, and new painted backgrounds in five zones
+- Also new this week: a redone opening with new music, a painted beach, and [an official wiki](https://sirtanta.github.io/ironbound-releases/wiki/) with a walkthrough that hides its answers until you tap them
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
