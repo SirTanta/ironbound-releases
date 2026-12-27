@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Ironbound: demo</title>
-<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ironbound"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#130d14"><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><!--/app-->
 <meta name="description" content="Ironbound demo: drive an old rescue tank across a ruined road at sunset, climb out, and fight on foot. Plays in your browser, on phone or computer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>
@@ -43,12 +42,12 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout
 <script src="godot.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:31197664,tunes:14001960},total=SIZES.zip+SIZES.pck;let got=0;
+const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:31348120,tunes:14001960},total=SIZES.zip+SIZES.pck;let got=0,more=0;
 const realFetch=window.fetch.bind(window);
 const fail=e=>{$('msg').textContent='The game could not start: '+(e&&e.message||e);$('bar').remove()};
 // What arrives is counted as it goes by, and handed straight on.
 const flow=async(n,count)=>{const r=await realFetch(n);if(!r.ok)throw Error(n+' returned '+r.status);
-  return r.body.pipeThrough(new TransformStream({transform(c,o){got+=count?c.length:0;$('bar')&&($('bar').value=got/total);if(got>=total&&$('msg'))$('msg').textContent='Starting…';o.enqueue(c)}}))};
+  return r.body.pipeThrough(new TransformStream({transform(c,o){got+=count?c.length:0;if(!count)window.__more=(more+=c.length)/SIZES.tunes;$('bar')&&($('bar').value=got/total);if(got>=total&&$('msg'))$('msg').textContent='Starting…';o.enqueue(c)}}))};
 (async()=>{
   if(!window.DecompressionStream)throw Error('this browser is too old. Please update it');
   // The engine travels squeezed and is unpacked, and made ready, while it is still arriving.
@@ -69,7 +68,7 @@ const flow=async(n,count)=>{const r=await realFetch(n);if(!r.ok)throw Error(n+' 
   $('canvas').focus();await new Promise(r=>{let n=0;const f=()=>++n<12?requestAnimationFrame(f):r();requestAnimationFrame(f)});
   $('load').classList.add('gone');setTimeout(()=>$('load').remove(),800);
   // Most of the music follows once the game is up: see Sound._unpack. If it never comes, the first zone's tunes serve.
-  const tunes=async(tries)=>{try{const b=await new Response(await flow('tunes.wasm',false)).arrayBuffer();if(b.byteLength!==SIZES.tunes)throw Error('short');engine.copyToFS('/tunes.pck',b);window.__tunes=1}
+  const tunes=async(tries)=>{more=0;try{const b=await new Response(await flow('tunes.wasm',false)).arrayBuffer();if(b.byteLength!==SIZES.tunes)throw Error('short');engine.copyToFS('/tunes.pck',b);window.__tunes=1}
     catch(e){if(tries>0)setTimeout(()=>tunes(tries-1),15000)}};
   setTimeout(()=>tunes(4),1500);
 })().catch(fail);

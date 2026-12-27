@@ -16,7 +16,7 @@ Outside, you drive, jump and shoot. Where the tank can't go, you climb out and f
 - **[Controls](Controls.md)**: phone, keyboard and gamepad
 - **[Zones](Zones.md)**, **[Sections](Sections.md)** and **[Dungeons](Dungeons.md)**: where you can go
 - **[Bosses](Bosses.md)**: how each one works, if you're stuck
-- **[Tools and upgrades](Tools-and-Upgrades.md)** and **[Gear](Gear.md)**: what makes you stronger
+- **[Weapons](Weapons.md)**, **[Tools and upgrades](Tools-and-Upgrades.md)** and **[Gear](Gear.md)**: what makes you stronger
 - **[Boss Practice and Salvage Run](Extra-Modes.md)**: outside the story
 - **[Known issues](Known-Issues.md)** and **[Questions](Questions.md)**
 

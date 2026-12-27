@@ -19,7 +19,7 @@ Most dungeon doors open onto a section on foot. Climb or drop through it, and th
 
 <details><summary>The Stacks, The Sump, The Lock Tower and The Culverts</summary>
 
-These four don't lead to a dungeon. Each has a chest at the far end, and a door beside it that takes you back to the road.
+These four don't lead to a dungeon. Each has a chest at the far end with a new [weapon](Weapons.md) in it, and a door beside it that takes you back to the road. Opening the chest clears the section, and the map puts a tick on it.
 
 - **The Stacks** starts on the High Line. Go up.
 - **The Sump** starts in the Drains. Go down.
