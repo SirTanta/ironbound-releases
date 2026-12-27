@@ -2,7 +2,7 @@
 
 ![Driving](../media/drive.gif)
 
-**The story in one line:** you were ordered to pick up a tank and its crew and come straight back. You keep stopping for people instead.
+**The story in one line:** you were ordered to pick up a stranded crew and come straight back. You keep stopping for people instead.
 
 ## Your first ten minutes
 1. **Drive right.** Jump the gaps and shoot what's in the way. If you fall, you can always jump back out.
