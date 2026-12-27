@@ -3,11 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- A JOB BOARD, open from the first road. Fetch people who are stranded in the back of the tank, with raiders after you. Haul things that break, put up a tent and hold it, hunt down raiders with a name
-- The jobs are about people, and the people know each other. Whoever you help stays where you brought them, with more to say later
-- Every job spreads your name, and a name is worth something. Jobs come round again, harder, for other people
-- Go back into any dungeon you have cleared. The lift just inside goes deeper every time
-- LOOK INSIDE the tank: a bed, a kettle, a ramp, and room for a few
+- Hints are only for whoever asks. When a puzzle has you stuck, a cord drops from the ceiling. Pull it for a hint, pull it again to be shown the next step, or leave it hanging and work it out yourself
+- The grapple is animated every way you fire it, up and down as well as across
+- New faces for the people on the job board
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
