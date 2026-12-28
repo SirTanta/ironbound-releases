@@ -39,5 +39,5 @@ When it marches at you, lead it over one of the floor grates. Its leg goes throu
 ## In every boss fight
 - Helpers turn up. Beat them for repairs.
 - If you're nearly beaten, another one comes sooner.
-- **Boss Practice** on the title screen lets you try any of these without touching your story.
-- If it's too much, change the difficulty on the title screen at any time.
+- **Boss Practice**, under **Play modes** on the title screen, lets you try any of these without touching your story.
+- If it's too much, change the difficulty in **Settings**, on the title screen, at any time.
