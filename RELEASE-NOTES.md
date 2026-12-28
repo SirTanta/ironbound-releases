@@ -3,19 +3,16 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Bosses are a real fight now.** Each has to be opened five or more times however strong your guns are, they hurry as they fail, and their last half hits harder. Do well and something falls off to patch you up
-- **A beaten boss drops its upgrade.** It's yours when you pick it up, and it comes after you if you forget it
-- **Boss fights look the part:** painted fire, sparks, steam, shockwaves and explosions
-- **The rifle is a rifle:** one true shot, in five clear steps of power
-- **Dungeons look and play better:** painted holes, rails, belts, pools and floor plates, tougher guards, and a hint sign that waits 45 seconds
-- **The subway goes somewhere from the first day.** Take the steps down on foot
-- **A new boom for charged shots,** and live current that looks live
-- **The menu button is in the upper right corner**
-- **What falls on the road falls from something you can see,** and the freight train runs on real track
-- **Every road between the zones has its own landmark**
-- **The dark posts that pass in front** go see-through when they cover anything that matters
-- Bertha's ramp comes down behind her, her smoke is smoke, and she knocks four times before she catches
-- Clear save points, straight ladders, no clipping into crates, and Silas doesn't kick out mid-run any more
+- **Booms go BOOM.** Shells, mines, barrels, charged shots, machines and bosses blow up out from the middle, with a flash, a kick to the picture and a deeper sound
+- **The Sluiceway is a chase:** a flood comes down the tunnel behind you, and one gate at the end still drops
+- **The Culverts and the Sump are crossings:** hop across on rafts, or on somebody's front doors, before they sink under you
+- **The Penstocks:** the river comes down the pipe in one wall. Stand in an alcove and let it go by
+- **When something big happens, the picture goes wide.** The music stops, there's a breath of nothing, and then it bursts. One on each road, and one in every dungeon
+- **Three new pieces of music,** for running, riding and waiting it out. They're in the jukebox too
+- **Bank Patrol never dives at a spot you can't get out of**
+- Jump off a moving raft and you keep its speed
+- In the places you go through on foot, you were sometimes safe from harm for a second for no reason. You aren't any more
+- The save lamps from the road no longer show up in places where they don't work
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
