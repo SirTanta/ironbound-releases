@@ -3,17 +3,14 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **No two climbs are the same.** The Relay Yard has long ladders, broken bridges and searchlights. The Stacks go up brick chimneys, with bricks coming down. The Lock Tower fills with water while you ride the lifts
-- **The Gutters come away under you,** and the loads in the Crane Shaft swing. Jump when two come together
-- **Enemies show how much they have left,** once you've hurt them
-- **Shots land where you see them land.** Out on the road, a shot that touches Silas counts
-- **Rubble.** Whatever the tank smashes through breaks up and flies
-- **Your charge shot starts small and grows** as you get further along the road
-- **Explosions no longer drown out the music**
-- The big grey columns in front of the road are gone
-- Driving into Broken Road for the first time goes straight to the radio
-- In the opening, the flood comes in more gently, and the tank's wheels line up and turn
-- One wheel on the winch at the Base, not two
+- **Every boss has a new trick.** Once you've hurt it enough, it starts doing something it didn't do before, and no two are the same. It always shows you where it will hit first
+- **The Road Sentinel** shakes the bridge down. Get to the stretch that isn't marked
+- **The Relay Sentry** fires a grid across the floor. Step off the lines
+- **The Bank Patrol** rakes the road with gunfire. Jump it as it reaches you
+- **The Pump Guardian** sends a wall of water with one gap in it
+- While a boss does that, nobody else shoots at you
+- Mines, signal lamps, shock strips, floor grates and burning tires are painted now
+- In the opening, Silas is the same man all the way from the door to the driver's seat
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
