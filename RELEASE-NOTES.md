@@ -3,11 +3,19 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Loads much faster in a browser.** The title is up after about a third of the download. The rest comes in while you're looking at it
-- **Over the Road Sentinel.** Bertha rolls up over the roof and off the back, sparks and all. She used to slip through the middle of it
-- **Nobody stands on air.** The broken ends of roads and platforms are painted right out to where Silas can stand
-- **Every sound effect checked.** Bertha's engine no longer ticks, chopped-off endings are mended, and a busy fight doesn't cut sounds short
-- **The title song goes round and round,** with no fade
+- **Bosses are a real fight now.** Each has to be opened five or more times however strong your guns are, they hurry as they fail, and their last half hits harder. Do well and something falls off to patch you up
+- **A beaten boss drops its upgrade.** It's yours when you pick it up, and it comes after you if you forget it
+- **Boss fights look the part:** painted fire, sparks, steam, shockwaves and explosions
+- **The rifle is a rifle:** one true shot, in five clear steps of power
+- **Dungeons look and play better:** painted holes, rails, belts, pools and floor plates, tougher guards, and a hint sign that waits 45 seconds
+- **The subway goes somewhere from the first day.** Take the steps down on foot
+- **A new boom for charged shots,** and live current that looks live
+- **The menu button is in the upper right corner**
+- **What falls on the road falls from something you can see,** and the freight train runs on real track
+- **Every road between the zones has its own landmark**
+- **The dark posts that pass in front** go see-through when they cover anything that matters
+- Bertha's ramp comes down behind her, her smoke is smoke, and she knocks four times before she catches
+- Clear save points, straight ladders, no clipping into crates, and Silas doesn't kick out mid-run any more
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
