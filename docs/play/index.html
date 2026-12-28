@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Ironbound: demo</title>
-<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ironbound"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#130d14"><script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><!--/app-->
 <meta name="description" content="Ironbound demo: drive an old rescue tank across a ruined road at sunset, climb out, and fight on foot. Plays in your browser, on phone or computer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>
@@ -59,7 +58,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout
 <script src="godot.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:30851592,tunes:15921948},total=SIZES.zip+SIZES.pck;let got=0,more=0;
+const $=i=>document.getElementById(i),RAW=39513091,SIZES={zip:10083662,pck:3444724,tunes:15074872,story:5209256,rest:23099268},total=SIZES.zip+SIZES.pck;let got=0,more=0;
 const realFetch=window.fetch.bind(window);
 const fail=e=>{$('msg').textContent='The game could not start: '+(e&&e.message||e);$('bar').remove()};
 // What arrives is counted as it goes by, and handed straight on.
@@ -72,8 +71,16 @@ const flow=async(n,count)=>{const r=await realFetch(n);if(!r.ok)throw Error(n+' 
   const gameBody=flow('game.wasm',true);
   const files={'index.wasm':[engineBody,'application/wasm'],'index.pck':[gameBody,'application/octet-stream']};
   window.fetch=async(u,o)=>{const n=String(u.url||u).split('/').pop();if(!files[n])return realFetch(u,o);return new Response(await files[n][0],{headers:{'Content-Type':files[n][1]}})};
+  // The opening and the road follow, as soon as those two are down and while the engine is still being made ready: whichever is
+  // wanted first. scripts/parcels.gd picks them up. The game cannot do without them, so it goes on asking.
+  window.__part={};let up;const ready=new Promise(r=>up=r),pause=t=>new Promise(r=>setTimeout(r,t));
+  const piece=async n=>{for(;;){try{const r=await realFetch(n+'.wasm');if(!r.ok)throw Error(r.status);const w=r.body.getReader(),b=new Uint8Array(SIZES[n]);let at=0;
+      for(;;){const {done,value}=await w.read();if(done)break;if(at+value.length>b.length)throw Error('long');b.set(value,at);at+=value.length;window.__part[n]=at/b.length}
+      if(at!==b.length)throw Error('short');const e=await ready;e.copyToFS('/'+n+'.pck',b.buffer);return}catch(e){window.__part[n]=0;await pause(4000)}}};
+  let begun=0;try{begun=+localStorage.ib_on}catch(e){}
+  const rest=(async()=>{if(!SIZES.rest)return;while(got<total&&!$('lost')?.offsetParent)await pause(100);for(const n of begun?['rest','story']:['story','rest'])await piece(n)})();
   const engine=new Engine({args:[],canvasResizePolicy:2,executable:'index',mainPack:'index.pck',focusCanvas:true,ensureCrossOriginIsolationHeaders:false,fileSizes:{'index.pck':SIZES.pck,'index.wasm':RAW},gdextensionLibs:[],canvas:$('canvas')});
-  await engine.startGame();
+  await engine.startGame();up(engine);
   // Phones: go full screen on the first tap where allowed, so edge swipes are less likely to leave the game,
   // and tell the engine when the page is hidden or shown.
   if(matchMedia('(pointer:coarse)').matches){
@@ -90,7 +97,7 @@ const flow=async(n,count)=>{const r=await realFetch(n);if(!r.ok)throw Error(n+' 
   // and two songs after that, where there are any (Sound.SMALL)
   const songs=async(tries)=>{try{if(!SIZES.songs)return;while(!window.__music)await new Promise(r=>setTimeout(r,1000));const b=await(await fetch('songs.wasm')).arrayBuffer();if(b.byteLength!==SIZES.songs)throw Error('short');engine.copyToFS('/songs.pck',b);window.__songs=1}
     catch(e){if(tries>0)setTimeout(()=>songs(tries-1),15000)}};
-  setTimeout(()=>{tunes(4);songs(4)},1500);
+  rest.then(()=>{tunes(4);songs(4)});
 })().catch(fail);
 }
 </script></body></html>
