@@ -3,13 +3,12 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Every attack is painted now**, not just the bosses'. Mortars, lightning, falling rock, all of Silas's guns and all of Bertha's, and the flash where a shot lands
-- **What enemies fire is dark red**, so you can tell it from your own at a glance
-- **Bertha looks the part.** Fire from her boost, stones and dust off her wheels, and smoke and sparks from her roof when she's badly hurt
-- **Going over the Road Sentinel** throws real sparks, from whichever wheels are on its armour
-- Silas turns round on a planted foot, so his leg doesn't kick up
-- Silas swims with his shoulders at the water
-- Continue on the title screen has lost its odd arrow
+- **Bertha hits as hard as she looks.** Shields and armour plate break after a couple of shells, and man-sized enemies get knocked off their feet
+- **Shots don't just vanish.** Bullets slow, dip and fade, and Bertha's shells drop and burst on the ground
+- **Shots land on the enemy they hit**, with the flash and sparks right where they struck
+- **Messages have their own box** at the bottom of the screen, out of the way of the fight
+- Jumping off Bertha no longer sets off a huge ring
+- Going over the Road Sentinel throws sparks from under the wheels
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
