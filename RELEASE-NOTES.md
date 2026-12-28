@@ -3,9 +3,8 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **You can tell when a section is done:** a big CLEARED banner when you open the chest, a green tick on the door outside, and a clearer tick on the map
-- **Smoother swinging** on the grapple: no more jerks at the top, no spinning round, and letting go keeps your speed
-- **Also new this week:** a longer road between the two zones with a raider camp and a tower on it
+- **Mouse and keyboard:** move the mouse and the sight appears. Click to fire, hold right click to charge, and use the wheel to change guns. The [controls](https://sirtanta.github.io/ironbound-releases/wiki/controls.html) page has all of it
+- **New opening song,** with low strings and a horn in place of the harp
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
