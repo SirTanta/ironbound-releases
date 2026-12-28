@@ -3,8 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Three save slots,** under Saves on the title screen. The game you had is in slot 1
-- **Take your save with you:** copy a save code on one device and paste it on another. No account needed, and demo saves will work in the full game
+- **Bertha is longer.** A fifth longer from end to end, with the same height and the same big wheels. She has a lot of people to pick up
+- **A new title screen that's alive.** Dusk turns to night, morning and day while you watch. Stars twinkle, clouds drift, the lanterns flicker, and the water glints
+- **One row of buttons along the bottom.** Salvage Run and Boss Practice are under Play modes, Start over is under Saves, and Difficulty is in Settings
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
