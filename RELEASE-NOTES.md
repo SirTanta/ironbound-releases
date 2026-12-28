@@ -3,7 +3,8 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **New version of the title song:** no more music box, harp or chimes. It starts on a horn, picks up the road, and fades away at the end
+- **The road between the two zones has its own music,** with its own song for fights. Each zone's tune now starts when you arrive there
+- **A new song at the fire** at Crossroads, when somebody is waiting there for you
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
