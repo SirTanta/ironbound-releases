@@ -3,9 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Bertha is longer.** A fifth longer from end to end, with the same height and the same big wheels. She has a lot of people to pick up
-- **A new title screen that's alive.** Dusk turns to night, morning and day while you watch. Stars twinkle, clouds drift, the lanterns flicker, and the water glints
-- **One row of buttons along the bottom.** Salvage Run and Boss Practice are under Play modes, Start over is under Saves, and Difficulty is in Settings
+- **Loads much faster in a browser.** The title is up after about a third of the download. The rest comes in while you're looking at it
+- **Over the Road Sentinel.** Bertha rolls up over the roof and off the back, sparks and all. She used to slip through the middle of it
+- **Nobody stands on air.** The broken ends of roads and platforms are painted right out to where Silas can stand
+- **Every sound effect checked.** Bertha's engine no longer ticks, chopped-off endings are mended, and a busy fight doesn't cut sounds short
+- **The title song goes round and round,** with no fade
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
