@@ -3,8 +3,7 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Mouse and keyboard:** move the mouse and the sight appears. Click to fire, hold right click to charge, and use the wheel to change guns. The [controls](https://sirtanta.github.io/ironbound-releases/wiki/controls.html) page has all of it
-- **New opening song,** with low strings and a horn in place of the harp
+- **New version of the title song:** no more music box, harp or chimes. It starts on a horn, picks up the road, and fades away at the end
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
