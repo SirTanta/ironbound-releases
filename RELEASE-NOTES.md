@@ -3,8 +3,8 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **The road between the two zones has its own music,** with its own song for fights. Each zone's tune now starts when you arrive there
-- **A new song at the fire** at Crossroads, when somebody is waiting there for you
+- **Three save slots,** under Saves on the title screen. The game you had is in slot 1
+- **Take your save with you:** copy a save code on one device and paste it on another. No account needed, and demo saves will work in the full game
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
