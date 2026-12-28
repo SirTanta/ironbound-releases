@@ -3,16 +3,17 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Booms go BOOM.** Shells, mines, barrels, charged shots, machines and bosses blow up out from the middle, with a flash, a kick to the picture and a deeper sound
-- **The Sluiceway is a chase:** a flood comes down the tunnel behind you, and one gate at the end still drops
-- **The Culverts and the Sump are crossings:** hop across on rafts, or on somebody's front doors, before they sink under you
-- **The Penstocks:** the river comes down the pipe in one wall. Stand in an alcove and let it go by
-- **When something big happens, the picture goes wide.** The music stops, there's a breath of nothing, and then it bursts. One on each road, and one in every dungeon
-- **Three new pieces of music,** for running, riding and waiting it out. They're in the jukebox too
-- **Bank Patrol never dives at a spot you can't get out of**
-- Jump off a moving raft and you keep its speed
-- In the places you go through on foot, you were sometimes safe from harm for a second for no reason. You aren't any more
-- The save lamps from the road no longer show up in places where they don't work
+- **No two climbs are the same.** The Relay Yard has long ladders, broken bridges and searchlights. The Stacks go up brick chimneys, with bricks coming down. The Lock Tower fills with water while you ride the lifts
+- **The Gutters come away under you,** and the loads in the Crane Shaft swing. Jump when two come together
+- **Enemies show how much they have left,** once you've hurt them
+- **Shots land where you see them land.** Out on the road, a shot that touches Silas counts
+- **Rubble.** Whatever the tank smashes through breaks up and flies
+- **Your charge shot starts small and grows** as you get further along the road
+- **Explosions no longer drown out the music**
+- The big grey columns in front of the road are gone
+- Driving into Broken Road for the first time goes straight to the radio
+- In the opening, the flood comes in more gently, and the tank's wheels line up and turn
+- One wheel on the winch at the Base, not two
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
