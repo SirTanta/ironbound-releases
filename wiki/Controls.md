@@ -14,22 +14,27 @@ Turn it sideways. The pad is on the left, and the buttons are on the right. You 
 
 FIRE shows the gun you're holding, and SWAP shows the other one. SWAP appears once you've found a second [weapon](Weapons.md). One more button appears when you find a special weapon or Silas's light.
 
-## Keyboard
-| Key | What it does |
-|---|---|
-| A / D or arrows | Move |
-| W / S or arrows | Aim up and down, climb, kneel |
-| Space | Jump, or dodge inside |
-| J or X | Fire |
-| K or C, held | Charge |
-| E | Use |
-| L or V | Light, or special weapon |
-| R or Tab | Swap guns |
-| M | Map and pause |
+## Keyboard and mouse
+Just move the mouse and the sight appears. It aims in the tank, on foot and inside.
+
+| What it does | Mouse and keyboard | Keyboard only |
+|---|---|---|
+| Move | A / D (and W / S inside) | The same, or the arrows |
+| Aim | The mouse | W / S or arrows |
+| Fire | Left click | J or X |
+| Charge | Hold right click | Hold K or C |
+| Jump, or dodge inside | Space | Space |
+| Climb, kneel | W / S | W / S or arrows |
+| Use | E or F | E or F |
+| Change guns | The wheel, or 1 and 2 | R or Tab, or 1 and 2 |
+| Light, or special weapon | Middle click | L or V |
+| Next special weapon | Hold middle click | Hold L or V |
+| Map and pause | M or Esc | M or Esc |
+| Stand still and aim | | Hold Shift or Q |
+
+Press J to go back to aiming with the keys.
 
 On a ladder, hold **FIRE** and he stays put. Then up and down aim his shot at a slant.
-
-**Settings → Controls: Modern** lets you move and aim separately, with the mouse on a computer.
 
 ## Gamepad
 Buttons are set up for a standard gamepad: A jumps, X fires, B charges, Y uses, pressing the right stick swaps guns, and Start opens the map. I haven't tested this on a real gamepad yet, so tell me how it goes.

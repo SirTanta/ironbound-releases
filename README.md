@@ -51,15 +51,17 @@ It's free and there's no account. In the browser there's nothing to install, and
 
 On a phone, turn it sideways and use the buttons on the screen. On a computer:
 
-| Key | What it does |
+| Key or button | What it does |
 |---|---|
 | A / D | Move |
 | Space | Jump (dodge, inside) |
-| J | Fire |
-| K, held | Charge a bigger shot |
-| W / S | Aim up / down, climb, kneel |
-| E | Use: climb out, open, talk |
-| L | Light, or the tank's special weapon |
+| Mouse | Aim |
+| Left click, or J | Fire |
+| Hold right click, or K | Charge a bigger shot |
+| W / S | Climb, kneel, and aim if you're not using the mouse |
+| E or F | Use: climb out, open, talk |
+| Wheel, or 1 and 2 | Change guns |
+| Middle click, or L | Light, or the tank's special weapon |
 | M | Map and pause |
 
 There's more in the [wiki](https://sirtanta.github.io/ironbound-releases/wiki/controls.html).
