@@ -3,9 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **The road between the two zones is twice as long,** and there's something to do on it: two fights, a raider camp to take on foot, and a tower with a chest on top. It pays to do them all
-- **Longer sections:** Crossroads runs straight on into Scrap Flats, with fewer cuts along the way
-- **The tank faces the way you left it** when you come back to your game
+- **You can tell when a section is done:** a big CLEARED banner when you open the chest, a green tick on the door outside, and a clearer tick on the map
+- **Smoother swinging** on the grapple: no more jerks at the top, no spinning round, and letting go keeps your speed
+- **Also new this week:** a longer road between the two zones with a raider camp and a tower on it
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
