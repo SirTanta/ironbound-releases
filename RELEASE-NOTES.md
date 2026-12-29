@@ -3,9 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Bertha rides on real springs.** She lands on her nose, rocks back, forward and back again, squats when she jumps, dips when she brakes, and the cannon shoves her back
-- Silas has something to say about long drops
-- The name of a place no longer covers what somebody is saying
+- **You can hear the radio.** Two calls on Broken Road have voices now, Commander Rell's and Iven's, and the words appear as they are spoken
+- **Bertha has a radio on her dash** that keeps those calls. Look inside her and play them back
+- The flags on her mast and the things people have given you are painted now, and the cloth moves
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
