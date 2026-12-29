@@ -3,12 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **Bertha hits as hard as she looks.** Shields and armour plate break after a couple of shells, and man-sized enemies get knocked off their feet
-- **Shots don't just vanish.** Bullets slow, dip and fade, and Bertha's shells drop and burst on the ground
-- **Shots land on the enemy they hit**, with the flash and sparks right where they struck
-- **Messages have their own box** at the bottom of the screen, out of the way of the fight
-- Jumping off Bertha no longer sets off a huge ring
-- Going over the Road Sentinel throws sparks from under the wheels
+- **People talk like there's a war on.** Rougher, funnier and more 1940s, with some strong language, and everyone sounds like themselves
+- **The road between the zones has a proper tower** to climb
+- An achievement no longer pops up on top of what somebody is saying
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
