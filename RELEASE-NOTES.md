@@ -3,9 +3,11 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **You can hear the radio.** Two calls on Broken Road have voices now, Commander Rell's and Iven's, and the words appear as they are spoken
-- **Bertha has a radio on her dash** that keeps those calls. Look inside her and play them back
-- The flags on her mast and the things people have given you are painted now, and the cloth moves
+- **Survival has an ending.** Six waves with somebody big in the last, and then you've won. Ring the bell again for a harder round
+- **Every dungeon has its own puzzles.** No more pushing crates onto plates everywhere
+- **Climb back into Bertha in a raider camp and the fight goes on.** Nobody vanishes, and they hit as hard as a tank deserves
+- **Swing across.** The long gaps and the big cranes have rings over them, once you have the Grapple
+- What enemies drop lands properly now, and rides along on a moving platform
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
