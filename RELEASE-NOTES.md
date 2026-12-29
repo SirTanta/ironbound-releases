@@ -3,9 +3,9 @@
 The first public demo. **[Play it in your browser](https://sirtanta.github.io/ironbound-releases/play/)**, on a phone or a computer.
 
 **New in this version**
-- **People talk like there's a war on.** Rougher, funnier and more 1940s, with some strong language, and everyone sounds like themselves
-- **The road between the zones has a proper tower** to climb
-- An achievement no longer pops up on top of what somebody is saying
+- **Bertha rides on real springs.** She lands on her nose, rocks back, forward and back again, squats when she jumps, dips when she brakes, and the cannon shoves her back
+- Silas has something to say about long drops
+- The name of a place no longer covers what somebody is saying
 
 **What's in it**
 - Broken Road and Waterworks, the first two zones
